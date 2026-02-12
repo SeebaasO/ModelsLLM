@@ -1,8 +1,9 @@
 ### DotnetCore ###
 # .NET Core build folders
-appsettings.Development.json
-appsettings.json
-bin/Debug/net7.0/appsettings.json
+bin/
+obj/
+appsettings.*.json
+!appsettings.json.example
 
 ################################################################################
 # Este archivo .gitignore ha sido creado automáticamente por Microsoft(R) Visual Studio.
@@ -375,4 +376,3 @@ FodyWeavers.xsd
 compiled/
 *.rar
 /Scripts
-/integracion_alqueria_sap/Scripts
