@@ -1,0 +1,32 @@
+[
+  {
+    "ContainingType": "ChatGPT.Controllers.ModelController",
+    "Method": "GetAnswerChatGPT",
+    "RelativePath": "api/Model/ChatGPT",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ChatGPT.Controllers.ModelController",
+    "Method": "GetAnswerGemini",
+    "RelativePath": "api/Model/Gemini",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ChatGPT.Controllers.ModelController",
+    "Method": "GetAnswerOllama",
+    "RelativePath": "api/Model/Ollama",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

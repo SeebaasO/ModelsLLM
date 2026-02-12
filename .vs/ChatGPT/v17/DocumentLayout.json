@@ -1,0 +1,138 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sebas\\Documents\\Proyectos\\ChatGPT\\ChatGPT\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FF6EA90D-671E-465C-A953-F15895C853C9}|ChatGPT.csproj|c:\\users\\sebas\\documents\\proyectos\\chatgpt\\chatgpt\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FF6EA90D-671E-465C-A953-F15895C853C9}|ChatGPT.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF6EA90D-671E-465C-A953-F15895C853C9}|ChatGPT.csproj|c:\\users\\sebas\\documents\\proyectos\\chatgpt\\chatgpt\\repository\\modelrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF6EA90D-671E-465C-A953-F15895C853C9}|ChatGPT.csproj|solutionrelative:repository\\modelrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF6EA90D-671E-465C-A953-F15895C853C9}|ChatGPT.csproj|c:\\users\\sebas\\documents\\proyectos\\chatgpt\\chatgpt\\models\\response\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF6EA90D-671E-465C-A953-F15895C853C9}|ChatGPT.csproj|solutionrelative:models\\response\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF6EA90D-671E-465C-A953-F15895C853C9}|ChatGPT.csproj|c:\\users\\sebas\\documents\\proyectos\\chatgpt\\chatgpt\\controllers\\modelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF6EA90D-671E-465C-A953-F15895C853C9}|ChatGPT.csproj|solutionrelative:controllers\\modelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF6EA90D-671E-465C-A953-F15895C853C9}|ChatGPT.csproj|c:\\users\\sebas\\documents\\proyectos\\chatgpt\\chatgpt\\repository\\irepository\\isqlfactoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF6EA90D-671E-465C-A953-F15895C853C9}|ChatGPT.csproj|solutionrelative:repository\\irepository\\isqlfactoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 171,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\sebas\\Documents\\Proyectos\\ChatGPT\\ChatGPT\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\sebas\\Documents\\Proyectos\\ChatGPT\\ChatGPT\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAC/AQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-08-04T19:47:32.683Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{f4e46f1e-cf83-40aa-b568-a627394bc994}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ModelController.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Documents\\Proyectos\\ChatGPT\\ChatGPT\\Controllers\\ModelController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ModelController.cs",
+              "ToolTip": "C:\\Users\\sebas\\Documents\\Proyectos\\ChatGPT\\ChatGPT\\Controllers\\ModelController.cs",
+              "RelativeToolTip": "Controllers\\ModelController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAwDEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T19:11:40.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Settings.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Documents\\Proyectos\\ChatGPT\\ChatGPT\\Models\\Response\\Settings.cs",
+              "RelativeDocumentMoniker": "Models\\Response\\Settings.cs",
+              "ToolTip": "C:\\Users\\sebas\\Documents\\Proyectos\\ChatGPT\\ChatGPT\\Models\\Response\\Settings.cs",
+              "RelativeToolTip": "Models\\Response\\Settings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T19:07:08.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ISqlFactoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Documents\\Proyectos\\ChatGPT\\ChatGPT\\Repository\\IRepository\\ISqlFactoryRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\IRepository\\ISqlFactoryRepository.cs",
+              "ToolTip": "C:\\Users\\sebas\\Documents\\Proyectos\\ChatGPT\\ChatGPT\\Repository\\IRepository\\ISqlFactoryRepository.cs",
+              "RelativeToolTip": "Repository\\IRepository\\ISqlFactoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T18:56:56.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ModelRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Documents\\Proyectos\\ChatGPT\\ChatGPT\\Repository\\ModelRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\ModelRepository.cs",
+              "ToolTip": "C:\\Users\\sebas\\Documents\\Proyectos\\ChatGPT\\ChatGPT\\Repository\\ModelRepository.cs",
+              "RelativeToolTip": "Repository\\ModelRepository.cs",
+              "ViewState": "AgIAAL8AAAAAAAAAAAAwwNsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T18:19:01.122Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
