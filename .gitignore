@@ -2,7 +2,7 @@
 # .NET Core build folders
 appsettings.Development.json
 appsettings.json
-
+bin/Debug/net7.0/appsettings.json
 
 ################################################################################
 # Este archivo .gitignore ha sido creado automáticamente por Microsoft(R) Visual Studio.
